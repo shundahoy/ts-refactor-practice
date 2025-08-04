@@ -1,0 +1,9 @@
+version: "3.8"
+services:
+  app:
+    build: .
+    container_name: ts-refactor-app
+    working_dir: /app
+    volumes:
+      - ./:/app
+    command: sh -c "npm install && tail -f /dev/null"
